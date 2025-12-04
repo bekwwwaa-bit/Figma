@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Profile Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f6fa;
+            color: #333;
+        }
+ 
+     
+
+        .main {
+            margin-left: 90px;
+            padding: 30px;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+         .search {
+            width: 300px;
+            padding: 10px;
+            border-radius: 30px;
+            border: 1px solid #ddd;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .profile img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .grid {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .input-box {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input, select {
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            margin-top: 5px;
+        }
+
+        .btn-edit {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            float: right;
+        }
+
+        .email-box {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f0f4ff;
+            border-radius: 10px;
+        }
+
+        .add-email {
+            margin-top: 15px;
+            padding: 10px 15px;
+            background: #e8eeff;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="icon"></div>
+        <div class="icon"></div>
+        <div class="icon"></div>
+        <div class="icon"></div>
+    </div>
+
+    <div class="main">
+        <div class="topbar">
+            <h2>Welcome, Bekzhan</h2>
+            <input type="text" class="search" placeholder="Search" />
+        </div>
+
+        <div class="card">
+            <button class="btn-edit">Edit</button>
+            <div class="profile">
+                <img src="https://avatars.mds.yandex.net/i?id=e233917018ea7f1e253821d1c0cb5aeb_l-5253970-images-thumbs&n=13" />
+                <div>
+                    <h3>Bekzhan Almas</h3>
+                    <p>almasbekzhan@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="input-box">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your First Name" />
+                </div>
+                <div class="input-box">
+                    <label>Nick Name</label>
+                    <input type="text" placeholder="Your NickName" />
+                </div>
+                <div class="input-box">
+                    <label>Gender</label>
+                    <select>
+                        <option>Select Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+                </div>
+                <div class="input-box">
+                    <label>Country</label>
+                    <select>
+                        <option>Select Country</option>
+                        <option>USA</option>
+                        <option>Italy</option>
+                        <option>Kazakhstan</option>
+                        <option>Armenia</option>
+                    </select>
+                </div>
+                <div class="input-box">
+                    <label>Language</label>
+                    <select>
+                        <option>Select Language</option>
+                        <option>English</option>
+                        <option>Kazakh</option>
+                        <option>Armenian</option>
+                        <option>Spanish</option>
+                        <option>Italian</option>
+                    </select>
+                </div>
+                <div class="input-box">
+                    <label>Time Zone</label>
+                    <select>
+                        <option>Select Time Zone</option>
+                        <option>UTC+5</option>
+                        <option>UTC+6</option>
+                    </select>
+                </div>
+            </div>
+
+            <h4 style="margin-top: 25px;">My Email Address</h4>
+            <div class="email-box">
+                almasbekzhan@gmail.com<br>
+                <small>1 day ago</small>
+            </div>
+
+            <button class="add-email">+ Add Email Address</button>
+        </div>
+    </div>
+</body>
+</html>
